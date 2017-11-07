@@ -17,7 +17,7 @@ This is because jest required "commonJS" modules. _(Will write a detailed post a
 
 **Solution:**
 
-1. Create en specific babel configuration in your `.babelrc` file.
+1. Create specific babel configuration in your `.babelrc` file.
 Example:
 ```
 {
