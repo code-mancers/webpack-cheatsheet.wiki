@@ -1,4 +1,7 @@
-**Issues with Tree-Shaking**
+# Issues with Tree-Shaking
+
+### Issue: Failing test after specifying `{"modules": false}` in `.babelrc` file.
+
 Webpack 2/3 comes with tree-shaking capability but you need to configure it. For making it work all you need to do  is to set {"modules": false} in your `.babelrc` file. Chances are after this change if you are using jest, your test would start failing with a weird error
 
 ```
