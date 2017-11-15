@@ -27,10 +27,6 @@ Example:
         "react",
         "env",
         "stage-2"
-      ],
-      "plugins": [
-        "transform-object-assign",
-        "transform-react-jsx-source",
       ]
     },
     "development": {
@@ -38,10 +34,6 @@ Example:
         "react",
         ["env", {"modules": false}],
         "stage-2"
-      ],
-      "plugins": [
-        "transform-object-assign",
-        "transform-react-jsx-source",
       ]
     },
     "production": {
@@ -49,13 +41,13 @@ Example:
         "react",
         ["env", {"modules": false}],
         "stage-2"
-      ],
-      "plugins": [
-        "transform-object-assign",
-        "transform-react-jsx-source",
       ]
     }
-  }
+  },
+  "plugins": [
+    "transform-object-assign",
+    "transform-react-jsx-source"
+  ]
 }
 ```
 
